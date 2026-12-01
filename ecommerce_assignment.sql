@@ -1,6 +1,6 @@
 -- Sales Data Analysis
 -- Objective: Analyze product sales using SQL window functions
-(base) shrushti@Mac git-assignment % pbpaste ecommerce_assignment.sql
+
 CREATE TABLE sales_data (
     productid INT,
     sale_date DATE,
@@ -63,13 +63,5 @@ SELECT productid,
        ) AS last_quantity
 
 FROM sales_data;
-(base) shrushti@Mac git-assignment % head -20 ecommerce_assignment.sql
-head: ecommerce_assignment.sql: No such file or directory
-(base) shrushti@Mac git-assignment % git status
-On branch main
 
-No commits yet
-
-nothing to commit (create/copy files and use "git add" to track)
-(base) shrushti@Mac git-assignment % 
 -- End of sales data analysis
