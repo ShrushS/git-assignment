@@ -72,3 +72,4 @@ No commits yet
 
 nothing to commit (create/copy files and use "git add" to track)
 (base) shrushti@Mac git-assignment % 
+-- End of sales data analysis
