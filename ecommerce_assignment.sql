@@ -67,7 +67,7 @@ FROM sales_data;
 -- Question 4: Calculate total sales quantity per product
 
 SELECT productid,
-       SUM(quantity_sold) AS total_quantity_sold
+       SUM(quantity_sold) AS total_units_sold
 FROM sales_data
 GROUP BY productid;
 -- End of sales data analysis
