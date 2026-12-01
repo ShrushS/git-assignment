@@ -1,3 +1,5 @@
+-- Sales Data Analysis
+-- Objective: Analyze product sales using SQL window functions
 (base) shrushti@Mac git-assignment % pbpaste ecommerce_assignment.sql
 CREATE TABLE sales_data (
     productid INT,
